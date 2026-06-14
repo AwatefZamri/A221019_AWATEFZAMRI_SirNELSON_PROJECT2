@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "77640711504",
+    "project_id": "ecotrackerproj2",
+    "storage_bucket": "ecotrackerproj2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:77640711504:android:60d4490aef22e2eb0e0055",
+        "android_client_info": {
+          "package_name": "com.example.a221019_awatefzamri_sirnelson_project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5v6HuNFDTVK8b7epnc4hVTTlIM8nv3Do"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
